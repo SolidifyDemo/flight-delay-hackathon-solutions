@@ -6,7 +6,7 @@ This repository includes a Copilot hackathon possible solutions for the intented
 
 ## 🗒️ Guide
 
-The Hackathon repository can be found here: https://github.com/SolidifyDemo/flight-delay-hackathon-template
+The Hackathon repository can be found here: [Hackathon](https://github.com/SolidifyDemo/flight-delay-hackathon-wso-template)
 
 
 ## 🤝 Contributing
